@@ -11,7 +11,10 @@ from task.app.main import run
 # - gemini-2.5-pro
 
 run(
-    # TODO:
+    deployment_name="gemini-2.5-pro",
+    print_request=True, # Switch to False if you do not want to see the request in console
+    print_only_content=False, # Switch to True if you want to see only content from response
+    n=2,
     #  1. Provide `deployment_name` with model from the list above👆
     #  2. Use `n` parameter with value in range from 1 to 5!
 )

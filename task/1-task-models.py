@@ -12,9 +12,9 @@ from task.app.main import run
 # - gemini-2.5-pro
 
 run(
-    deployment_name='INSERT_DEPLOYMENT_NAME',
-    print_request=False, # Switch to False if you do not want to see the request in console
-    print_only_content=False, # Switch to True if you want to see only content from response
+    deployment_name="o3-mini-2025-01-31", #"gpt-4o-mini-2024-07-18",
+    print_request=True, # Switch to False if you do not want to see the request in console
+    print_only_content=True, # Switch to True if you want to see only content from response
 )
 
 # The main goal of this task is to explore the functional capabilities of DIAL to be able to work with different
